@@ -1,13 +1,13 @@
 # Customer Segmentation Analysis
 
 ## Project Overview
-This project focuses on analyzing retail customer purchasing behavior and dividing customers into different spending groups.
+This project focuses on analyzing mall customers and grouping them based on their annual income and spending score using K-Means Clustering.
 
 ## Objective
-- Analyze customer purchasing patterns.
-- Calculate total spending for each customer.
-- Identify low, medium, and high-spending customers.
-- Visualize customer spending behavior.
+- Analyze customer purchasing behavior.
+- Identify different customer groups.
+- Apply K-Means Clustering.
+- Visualize customer segments.
 
 ## Technologies Used
 - Python
@@ -15,35 +15,26 @@ This project focuses on analyzing retail customer purchasing behavior and dividi
 - NumPy
 - Matplotlib
 - Seaborn
-- Jupyter Notebook
+- Scikit-learn
 
 ## Dataset
-Retail Sales Dataset containing:
-- Customer ID
+Mall Customers Dataset containing:
+- CustomerID
 - Gender
 - Age
-- Product Category
-- Quantity
-- Price per Unit
-- Total Amount
+- Annual Income
+- Spending Score
 
-## Project Workflow
-1. Import Python libraries.
-2. Load the retail sales dataset.
-3. Check missing values and duplicates.
-4. Calculate customer-wise total spending.
-5. Divide customers into three spending segments.
-6. Create visualizations.
-7. Analyze customer segments.
+## Project Steps
+1. Data Loading
+2. Data Inspection
+3. Data Visualization
+4. K-Means Clustering
+5. Customer Segmentation
+6. Results Export
 
-## Customer Segments
-- Low Spending
-- Medium Spending
-- High Spending
-
-## Visualizations
-1. Customer Segmentation Chart
-2. Spending Distribution Chart
+## Output
+Customers are divided into 5 clusters based on Annual Income and Spending Score.
 
 ## Conclusion
-This project helps understand customer purchasing behavior and identifies different customer spending groups. These insights can help businesses improve marketing strategies and customer engagement.
+This project helps understand customer behavior and identify different customer groups using machine learning techniques.
